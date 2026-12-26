@@ -68,10 +68,17 @@ h2 {
 }
 
 #taskList li {
+    display: flex;
+    align-items: center;
     background-color: #f4f4f4;
     padding: 10px;
     margin-top: 10px;
     border-radius: 5px;
+    gap: 10px;
+}
+
+#taskList li span {
+    flex: 1;
 }
 
 .completed {

@@ -22,7 +22,9 @@ taskButton.addEventListener("click", function() {
 
         let newTask = document.createElement("li");
 
-        newTask.textContent = taskInput.value;
+        let taskText = document.createElement("span");
+        taskText.textContent = taskInput.value;
+        newTask.appendChild(taskText);
 
         taskList.appendChild(newTask);
 
